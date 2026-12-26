@@ -1,0 +1,86 @@
+/* TryCoinLab - hoja de estilos global */
+
+/* 1. Variables: cambiar aquí un color lo cambia en toda la web */
+:root {
+  --fondo: #070b2b;
+  --panel: #0d1340;
+  --borde: #2a3372;
+  --texto: #f2f5ff;
+  --suave: #c3ccf2;
+  --cian: #4fe3ff;
+  --aviso: #ffb454;
+  --ok: #6ee7a8;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font-family: Inter, system-ui, sans-serif; line-height: 1.6; }
+h1, h2, h3, .logo { font-family: "Space Grotesk", system-ui, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 3.6rem); margin: 0 0 1rem; }
+h2 { font-size: 2rem; margin: 0 0 1.5rem; }
+h3 { font-size: 1.25rem; margin: 0 0 .5rem; }
+p { color: var(--suave); }
+a { color: var(--cian); }
+img { max-width: 100%; height: auto; }
+.contenedor { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; }
+.seccion { padding: 3.5rem 0; }
+.centrado { text-align: center; }
+
+/* 3. Cabecera y menú */
+.cabecera { border-bottom: 1px solid var(--borde); }
+.cabecera .contenedor { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 1rem; padding-bottom: 1rem; gap: 1rem; }
+.logo { font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.menu { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.menu a { color: var(--suave); text-decoration: none; }
+.menu a:hover, .menu a[aria-current="page"] { color: var(--cian); }
+.boton-menu { display: none; background: none; border: 1px solid var(--borde); color: var(--texto); border-radius: 8px; padding: .5rem .9rem; font: inherit; }
+
+/* 4. Portada de cada página */
+.hero { padding: 4.5rem 0 3rem; text-align: center; }
+.hero p { max-width: 640px; margin: 0 auto 1.5rem; font-size: 1.2rem; }
+
+/* 5. Botones */
+.boton { display: inline-block; padding: .85rem 1.6rem; border-radius: 8px; border: 1px solid var(--cian); font: 600 1rem Inter, sans-serif; text-decoration: none; cursor: pointer; margin: .25rem; }
+.boton-principal { background: var(--cian); color: var(--fondo); }
+.boton-secundario { background: transparent; color: var(--texto); border-color: #4a5599; }
+.boton:hover { filter: brightness(1.15); }
+
+/* 6. Rejilla y tarjetas */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 1.5rem; }
+.etiqueta { display: inline-block; border: 1px solid var(--cian); color: var(--cian); border-radius: 999px; padding: .1rem .7rem; font-size: .85rem; }
+.alerta { border-color: var(--aviso); }
+.alerta h3 { color: var(--aviso); }
+.precio { font: 700 2rem "Space Grotesk", sans-serif; color: var(--cian); }
+
+/* 7. Cadena de bloques decorativa */
+.cadena { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; }
+.bloque { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: .9rem 1.2rem; font-family: "Space Grotesk", monospace; }
+.bloque.alterado { border-color: var(--aviso); color: var(--aviso); }
+
+/* 8. Formularios */
+.campo { display: flex; flex-direction: column; gap: .35rem; margin-bottom: 1rem; }
+.campo input, .campo select, .campo textarea { background: var(--panel); border: 1px solid var(--borde); border-radius: 8px; color: var(--texto); padding: .75rem; font: inherit; }
+.error { color: var(--aviso); font-size: .9rem; }
+.exito { color: var(--ok); }
+
+/* 9. Tablas */
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid var(--borde); padding: .75rem; text-align: left; }
+
+/* 10. Organigrama y perfiles */
+.organigrama { text-align: center; }
+.organigrama .rejilla { margin-top: 1.5rem; }
+.foto { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 3px solid var(--cian); }
+
+/* 11. Pie */
+.pie { border-top: 1px solid var(--borde); padding: 2rem 0; font-size: .9rem; text-align: center; }
+
+/* 12. Móvil */
+@media (max-width: 760px) {
+  .boton-menu { display: block; }
+  .cabecera nav { width: 100%; }
+  .menu { display: none; width: 100%; flex-direction: column; }
+  .menu.abierto { display: flex; }
+}
