@@ -1,0 +1,4 @@
+/* Organigrama de la página de equipo */
+.organigrama .direccion { max-width: 280px; margin: 0 auto; border-color: var(--cian); }
+.organigrama .linea { width: 2px; height: 2rem; margin: 0 auto; background: var(--cian); }
+.organigrama .rejilla { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 0; padding-top: 1.5rem; border-top: 2px solid var(--cian); }
