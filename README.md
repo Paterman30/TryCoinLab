@@ -15,9 +15,42 @@ Este archivo es el Documento de Diseño Detallado (DDD) del proyecto.
 
 ## Diseño del producto
 
-> Pendiente: Pedro López.
+**Qué es.** TryCoinLab es un laboratorio web para practicar con criptomonedas sin dinero real. Tiene un monedero simulado y retos antiestafa.
 
-## Modelo de negocio
+**Por qué lo elegimos.** En la práctica 1 vimos que quien tiene la clave privada controla las monedas, y que su robo o pérdida no se puede revertir. También concluimos que las criptomonedas no nos parecen hoy la mejor opción para ahorrar. Por eso proponemos aprender, no invertir.
+
+**Problema.** Un principiante que aprende con dinero real puede pagar caro un error.
+
+**Propuesta de valor.** Practicar con fondos ficticios, entender cada error y aprender en español, sin promesas de ganancias.
+
+| Necesidad del usuario | Función | Prioridad |
+|---|---|---|
+| Practicar sin arriesgar dinero | Saldo ficticio y envío simulado | Alta |
+| Reconocer una estafa | Retos de Aceptar o Rechazar | Alta |
+| Entender los fallos | Explicación de cada error | Alta |
+| Revisar lo que ha hecho | Historial | Media |
+| Seguir su progreso | Plan Pro (no incluido en la demo) | Baja |
+| Usarlo con una clase | Panel del plan Aulas (no incluido en la demo) | Baja |
+
+Tienen prioridad alta las funciones sin las que el producto no resolvería el problema principal.
+
+### Pedro López, CPO
+
+Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia entrenando a otros. Me encargué de las páginas de producto y preguntas frecuentes, y de definir las prioridades.
+
+### Problemas encontrados (Pedro)
+
+- **Git:** no distinguía commit y push. Lo resolví practicando con GitHub Desktop.
+- **Rutas:** me costó entender cuándo usar `../`. Lo resolví fijándome en la carpeta de cada archivo.
+- **Tiempo:** empecé tarde. Dividí el trabajo en partes y subí cada una al terminarla.
+
+### Conclusiones (Pedro)
+
+He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
+
+
+
+## Diseño del producto
 
 > Pendiente: Jaime Aguilar.
 
