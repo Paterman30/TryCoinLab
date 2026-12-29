@@ -138,12 +138,14 @@ Estoy satisfecho con la base que hemos construido: todas las páginas comparten 
 
 La plantilla y el reparto por archivos nos ayudaron a trabajar sin pisarnos. Lo que peor llevamos fue el tiempo: empezamos tarde y gran parte del contenido se subió en los últimos días. Si lo repitiera, empezaría antes y pondría fechas intermedias para cada persona.
 
+He aprendido que una web puede funcionar en mi ordenador y fallar al publicarla, por ejemplo por una mayúscula en el nombre de un archivo. También he entendido mejor las rutas relativas y cómo Git une el trabajo de varias personas.
+
 > Pendiente: todo el equipo.
 
 ## Uso de IA
 
 ### Daniel Paterman
 
-He usado Claude como apoyo durante todo mi trabajo. Me escribió parte del código de mis páginas y encontró el fallo del menú en el móvil. Yo aporté todos los datos, subí los cambios al repositorio, comprobé la evolución de la web con dichos cambios y revisé el código que me pasó para mis páginas. También usé Canva para cambiar el fondo de mi foto de perfil a blanco.
+He usado Claude como apoyo durante todo mi trabajo. Me escribió gran parte del código de mis páginas y encontró el fallo del menú en el móvil. Yo aporté todos los datos, subí los cambios al repositorio, comprobé la evolución de la web con dichos cambios y revisé el código que me pasó para mis páginas. También usé Canva para cambiar el fondo de mi foto de perfil a blanco.
 
 > Pendiente: el resto del equipo.
