@@ -75,11 +75,23 @@ Mis puntos fuertes son la organización de proyectos y operaciones, el diseño d
 
 Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia entrenando a niños en fútbol. Por eso me encargué de definir las prioridades del producto y de las páginas de producto y preguntas frecuentes.
 
-## Tecnologías y aprendizajes
+## Tecnologías y aprendizajes (Adrián Arribas, CTO)
 
-> Pendiente: Adrián Arribas.
+- **HTML:** define el contenido y la estructura de cada página.
+- **CSS:** da los colores y el diseño. Usamos una hoja de estilos común para todas las páginas.
+- **JavaScript:** hace funcionar el envío simulado, los retos antiestafa y la validación del formulario.
+- **Git y GitHub Desktop:** guardan el historial de cambios y permiten trabajar en equipo.
+- **GitHub Pages:** publica la web en internet a partir del repositorio.
+
+He aprendido a crear una página, a comprobarla en el navegador y a subir mis cambios con commit y push.
 
 ## Decisiones técnicas
+
+- Todo funciona en el navegador: no hay servidor ni base de datos y no se guarda ningún dato.
+- En el laboratorio los textos se muestran con `textContent`, para que lo que escribe el usuario no se ejecute como código.
+- Los formularios usan `preventDefault` para que la página no se recargue.
+- Las rutas son relativas para que funcionen también en GitHub Pages.
+
 
 ### Estructura y diseño (Daniel Paterman)
 
@@ -91,7 +103,11 @@ Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia
 
 ### Laboratorio y formulario (Adrián Arribas)
 
-> Pendiente: Adrián Arribas.
+El laboratorio (`lab.html` y `lab.js`) permite practicar un envío con 1 moneda ficticia. Comprueba que haya dirección, que la cantidad sea mayor que 0 y que no supere el saldo. Actualiza el saldo, guarda un historial en pantalla y se puede reiniciar.
+
+Incluye 5 retos antiestafa con los botones Aceptar y Rechazar, una explicación de cada respuesta y una puntuación.
+
+El formulario de contacto (`contact.html` y `contact.js`) comprueba nombre, email, motivo, mensaje y privacidad. Muestra un aviso junto a cada error y un mensaje de éxito. Es una demostración: no envía ni guarda datos.
 
 ## Selección de socios
 
@@ -158,6 +174,14 @@ TryCoinLab/
 | Empecé tarde. | Dividí el trabajo en partes y subí cada una al terminarla. |
 | Al editar el README, sustituí por error el título de otro apartado. | Lo vi al revisar la web con ayuda de Claude y lo restauré. |
 
+### Adrián Arribas 
+
+| Problema | Solución |
+|---|---|
+| Al abrir la web desde el Mac, Safari no cargaba los estilos. | Desactivé las restricciones de archivos locales en los ajustes de desarrollador. |
+| El pull fallaba porque mi `contact.html` chocaba con una página provisional. | Aparté mi archivo, hice pull y lo volví a colocar encima. |
+| La foto se pegó en la carpeta con un nombre incorrecto. | La borré y copié el archivo `adrian.jpg`. |
+
 > Pendiente: el resto del equipo, cada uno con sus problemas reales.
 
 ## Conclusiones
@@ -174,6 +198,10 @@ He aprendido que una web puede funcionar en mi ordenador y fallar al publicarla,
 
 He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
 
+## Adrián Arribas
+
+Empecé con poco nivel y he conseguido una web que funciona. Lo más útil ha sido entender cómo se conectan HTML, CSS y JavaScript y cómo trabajar en equipo con GitHub.
+
 > Pendiente: todo el equipo.
 
 ## Uso de IA
@@ -185,5 +213,9 @@ He usado Claude como apoyo durante todo mi trabajo. Me escribió gran parte del 
 ### Pedro López
 
 He usado Claude como apoyo. Me escribió la mayor parte del código y de los textos de mis páginas y de mi parte del README, y me ayudó a revisar la web. Yo aporté mis datos y mi foto, y subí los cambios al repositorio.
+
+### Adrián Arribas 
+
+He usado Claude como apoyo. Me ha ayudado a generar el código del laboratorio, los retos, el formulario y mi página personal, la cuál he probado en el navegador y subido a GitHub, por último me ha ayudado a recortar y enderezar mi foto.
 
 > Pendiente: el resto del equipo.
