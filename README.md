@@ -48,9 +48,7 @@ Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia
 
 He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
 
-
-
-## Diseño del producto
+## Modelo de negocio
 
 > Pendiente: Jaime Aguilar.
 
@@ -86,6 +84,10 @@ La navegación tiene tres niveles: Inicio, las secciones y los perfiles. Ocho se
 ### Daniel Paterman · COO y UX/UI Lead
 
 Mis puntos fuertes son la organización de proyectos y operaciones, el diseño de interfaces y la usabilidad. Además, tengo el título de grado superior en Desarrollo de Aplicaciones Multiplataforma y ya había creado una aplicación web completa como trabajo de fin de ciclo. Por eso coordino el repositorio y la integración, y me encargo de los estilos comunes.
+
+### Pedro López · CPO
+
+Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia entrenando a niños en fútbol. Por eso me encargué de definir las prioridades del producto y de las páginas de producto y preguntas frecuentes.
 
 ## Tecnologías y aprendizajes
 
@@ -161,6 +163,15 @@ TryCoinLab/
 | La portada se publicó antes que las demás páginas, y casi todos los enlaces del menú daban error 404. | Creamos una página provisional por sección con la misma plantilla. |
 | Adrián ya había subido `lab.html` cuando iba a añadir la versión provisional, que lo habría sustituido. | Conservamos el suyo, quitamos el provisional y acordamos hacer pull antes de trabajar. |
 
+### Pedro López
+
+| Problema | Solución |
+|---|---|
+| No distinguía commit y push. | Practiqué con GitHub Desktop. |
+| Me costó entender cuándo usar `../`. | Me fijé en la carpeta de cada archivo. |
+| Empecé tarde. | Dividí el trabajo en partes y subí cada una al terminarla. |
+| Al editar el README, sustituí por error el título de otro apartado. | Lo detecté al revisar y lo restauré. |
+
 > Pendiente: el resto del equipo, cada uno con sus problemas reales.
 
 ## Conclusiones
@@ -173,6 +184,10 @@ La plantilla y el reparto por archivos nos ayudaron a trabajar sin pisarnos. Lo 
 
 He aprendido que una web puede funcionar en mi ordenador y fallar al publicarla, por ejemplo por una mayúscula en el nombre de un archivo. También he entendido mejor las rutas relativas y cómo Git une el trabajo de varias personas.
 
+### Pedro López
+
+He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
+
 > Pendiente: todo el equipo.
 
 ## Uso de IA
@@ -180,5 +195,9 @@ He aprendido que una web puede funcionar en mi ordenador y fallar al publicarla,
 ### Daniel Paterman
 
 He usado Claude como apoyo durante todo mi trabajo. Me escribió gran parte del código de mis páginas y encontró el fallo del menú en el móvil. Yo aporté todos los datos, subí los cambios al repositorio, comprobé la evolución de la web con dichos cambios y revisé el código que me pasó para mis páginas. También usé Canva para cambiar el fondo de mi foto de perfil a blanco.
+
+### Pedro López
+
+He usado Claude como apoyo. Me escribió la mayor parte del código y de los textos de mis páginas y de mi parte del README, y me ayudó a revisar la web. Yo aporté mis datos y mi foto, y subí los cambios al repositorio.
 
 > Pendiente: el resto del equipo.
