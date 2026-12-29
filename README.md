@@ -13,6 +13,16 @@ Este archivo es el Documento de Diseño Detallado (DDD) del proyecto.
 
 > Pendiente: Pablo Quiralte.
 
+### Estrategia de marca y captación · Esteban Puga
+
+Nos dirigimos a quienes abren un monedero por primera vez y a estudiantes y profesores que quieren practicar en clase. El lema «Equivócate aquí, no con tu dinero» explica por qué usamos un saldo ficticio. En la portada damos más importancia al botón «Probar el laboratorio» que a «Ver planes» para que cualquiera pueda hacer un primer envío antes de decidir si le interesa la propuesta.
+
+Usamos un tono cercano. En el blog, por ejemplo, antes de explicar qué es una frase semilla, enseñamos un mensaje que exige verificar el monedero en diez minutos. Así el lector puede pensar qué haría si lo recibiera.
+
+Para dar a conocer TryCoinLab proponemos la campaña «¿Aceptarías o rechazarías?». Publicaríamos un vídeo corto en Instagram y TikTok con ese mensaje, daríamos unos segundos para decidir y enlazaríamos al reto del laboratorio. El blog serviría para explicar las señales de engaño. A los profesores les propondríamos que cada alumno votase antes de comparar los motivos de su respuesta con los de sus compañeros.
+
+Para evaluar la campaña mediríamos qué porcentaje de visitantes que llegan desde el vídeo pulsa «Probar el laboratorio». Si pocos lo hacen, probaríamos a mostrar el reto al principio de la portada y compararíamos los resultados. Es una propuesta para el futuro. La demo no registra visitas ni clics.
+
 ## Diseño del producto
 
 **Qué es.** TryCoinLab es un laboratorio web para practicar con criptomonedas sin dinero real. Tiene un monedero simulado y retos antiestafa.
@@ -75,6 +85,10 @@ Mis puntos fuertes son la organización de proyectos y operaciones, el diseño d
 
 Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia entrenando a niños en fútbol. Por eso me encargué de definir las prioridades del producto y de las páginas de producto y preguntas frecuentes.
 
+### Esteban Puga · CMO
+
+Elegí marketing porque creo que puedo ayudar a que más gente conozca el proyecto. En atención al cliente y ventas he tenido que adaptar mis explicaciones a personas con dudas distintas. Esa experiencia me sirve para presentar el producto en la portada y para escribir sobre criptomonedas pensando en alguien que empieza de cero.
+
 ## Tecnologías y aprendizajes (Adrián Arribas, CTO)
 
 - **HTML:** define el contenido y la estructura de cada página.
@@ -109,6 +123,12 @@ Incluye 5 retos antiestafa con los botones Aceptar y Rechazar, una explicación 
 
 El formulario de contacto (`contact.html` y `contact.js`) comprueba nombre, email, motivo, mensaje y privacidad. Muestra un aviso junto a cada error y un mensaje de éxito. Es una demostración: no envía ni guarda datos.
 
+### Portada, blog e identidad visual · Esteban Puga
+
+En Inicio se reutilizan el menú, el pie, las tarjetas y los botones del equipo. Los estilos de la cadena de bloques están en `css/inicio.css` para que solo afecten a la portada. Las etiquetas `details` y `summary` permiten pensar la respuesta antes de desplegar la explicación sin añadir más JavaScript.
+
+Cada artículo incluye fecha, fuente y un enlace al perfil de su autor. El logotipo original de TryCoinLab está en `images/logo.svg`. El matraz representa el laboratorio y la moneda naranja recuerda el bloque alterado de Inicio. Al ser un dibujo vectorial, se puede usar tanto en la pestaña del navegador como en el perfil sin perder nitidez.
+
 ## Selección de socios
 
 > Pendiente: Pablo Quiralte.
@@ -125,7 +145,7 @@ Repartimos las páginas según el rol de cada uno, y cada persona es responsable
 | Pablo Quiralte | CEO | Startup y socios |
 | Adrián Arribas | CTO | Laboratorio y contacto |
 | Pedro López | CPO | Producto y preguntas frecuentes |
-| Esteban Puga | CMO | Inicio, blog y logo |
+| Esteban Puga | CMO | Portada y sus estilos, blog, logotipo, perfil personal y estrategia de marca |
 | Jaime Aguilar | CFO | Planes e información legal |
 
 Además, cada integrante hace su página personal.
@@ -182,6 +202,13 @@ TryCoinLab/
 | El pull fallaba porque mi `contact.html` chocaba con una página provisional. | Aparté mi archivo, hice pull y lo volví a colocar encima. |
 | La foto se pegó en la carpeta con un nombre incorrecto. | La borré y copié el archivo `adrian.jpg`. |
 
+### Esteban Puga
+
+| Problema | Solución |
+|---|---|
+| Al abrir el blog directamente en Safari veía el texto y los enlaces sobre fondo blanco. | Comprobé la ruta de la hoja de estilos y abrí el proyecto con un servidor local desde la carpeta principal. Así pude ver las tarjetas y el diseño del equipo. |
+| Al buscar el proyecto en el Mac encontré varias carpetas con el mismo nombre. | Identifiqué la que contenía el repositorio de TryCoinLab y su archivo `index.html`. |
+
 > Pendiente: el resto del equipo, cada uno con sus problemas reales.
 
 ## Conclusiones
@@ -197,6 +224,12 @@ He aprendido que una web puede funcionar en mi ordenador y fallar al publicarla,
 ### Pedro López
 
 He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
+
+### Esteban Puga
+
+Al preparar la portada me pareció más útil proponer un envío de 0,25 monedas y comprobar el saldo que limitarme a decir que el simulador era fácil de usar. Para que el ejemplo tuviera sentido, había que comprobar con qué saldo empezaba el laboratorio de Adrián.
+
+Lo del blog me ayudó a distinguir el contenido HTML de los estilos CSS. Podía leer los tres artículos aunque faltara todo el diseño. Si repitiéramos la práctica, pediría a alguien que no conociera el proyecto que intentara completar un reto sin ayuda para ver en qué paso se pierde.
 
 ## Adrián Arribas
 
@@ -217,5 +250,9 @@ He usado Claude como apoyo. Me escribió la mayor parte del código y de los tex
 ### Adrián Arribas 
 
 He usado Claude como apoyo. Me ha ayudado a generar el código del laboratorio, los retos, el formulario y mi página personal, la cuál he probado en el navegador y subido a GitHub, por último me ha ayudado a recortar y enderezar mi foto.
+
+### Esteban Puga
+
+Utilicé ChatGPT para generar el código de la portada y sus estilos, el blog, el logotipo y mi perfil, y para redactar mi parte del README. También me ayudó a consultar fuentes, probar las páginas y realizar las subidas desde GitHub Desktop. Yo aporté mis datos y la razón por la que elegí marketing, incorporé el contenido del blog y comprobé cómo se veía en el navegador.
 
 > Pendiente: el resto del equipo.
