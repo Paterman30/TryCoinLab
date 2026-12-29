@@ -11,7 +11,11 @@ Este archivo es el Documento de Diseño Detallado (DDD) del proyecto.
 
 ## Descripción de la startup
 
-> Pendiente: Pablo Quiralte.
+**TryCoinLab** es una startup tecnológica ficticia de ámbito educativo nacida a partir de nuestra investigación sobre criptomonedas en la Práctica 1 de Fundamentos de Ingeniería Informática (UFV, 2026). Bajo el lema **"Equivócate aquí, no con tu dinero"**, ofrecemos un laboratorio web en español para que principiantes, estudiantes y profesores puedan practicar el uso básico de un monedero y entrenar frente a estafas habituales sin arriesgar dinero real.
+
+- **Problema que resuelve:** En las redes blockchain, quien pierde o entrega su clave privada o frase semilla no puede revertir la operación. Sin embargo, la mayoría de usuarios novatos aprenden a base de prueba y error con fondos reales.
+- **Propuesta de valor:** Entorno seguro con saldo ficticio, envíos simulados, historial de operaciones y retos interactivos de "Aceptar" o "Rechazar" ante situaciones sospechosas, con explicaciones claras en español y sin promesas de ganancias.
+- **Alcance real:** TryCoinLab es un proyecto académico educativo; no vende, custodia ni intercambia criptomonedas, ni ofrece asesoramiento financiero o de inversión.
 
 ### Estrategia de marca y captación · Esteban Puga
 
@@ -93,7 +97,13 @@ La navegación tiene tres niveles: Inicio, las secciones y los perfiles. Ocho se
 
 Me interesa la parte económica y llevar un buen control de las cuentas. Me considero responsable, constante y organizado. Por eso me encargo de los costes, los ingresos y la sostenibilidad, y de las páginas de planes e información legal.
 
-> Pendiente: Pablo Quiralte, con un párrafo de cada integrante.
+### Pablo Quiralte · CEO
+
+Asume la visión global de la startup, la definición de la misión, visión, objetivos e historia (`startup.html`), el análisis de referentes del sector (`partners.html`) y la coordinación general del proyecto. Destaca por su capacidad de organización, enfoque estratégico y base técnica en programación (C y Java) para conectar la parte de negocio con la tecnológica.
+
+### Adrián Arribas · CTO
+
+Encargado de la lógica interactiva en JavaScript y las funcionalidades clave de la aplicación: el simulador y los retos del laboratorio (`lab.html`, `js/lab.js`) y la validación del formulario de contacto (`contact.html`, `js/contact.js`). Asume el rol técnico por su facilidad para programar lógica en cliente y resolver problemas de implementación.
 
 ### Daniel Paterman · COO y UX/UI Lead
 
@@ -149,7 +159,12 @@ Cada artículo incluye fecha, fuente y un enlace al perfil de su autor. El logot
 
 ## Selección de socios
 
-> Pendiente: Pablo Quiralte.
+Para la sección de socios y ecosistema (`public/partners.html`) se han seleccionado cuatro empresas reales y referentes del sector cripto, aclarando explícitamente que **no existe acuerdo comercial ni patrocinio** y sin utilizar sus logotipos:
+
+- **Ledger (`ledger.com`):** Fabricante de monederos físicos (*hardware wallets*). Se relaciona directamente con uno de los pilares de nuestra Práctica 1 y de TryCoinLab: la custodia segura de la clave privada fuera de internet. Aporta al ecosistema el referente práctico de cómo se protegen los fondos reales.
+- **Bit2Me (`bit2me.com`):** Empresa española de servicios de criptoactivos y formación en español. Resulta clave por su cercanía al mercado nacional y por ejemplificar el funcionamiento de plataformas dentro del marco regulatorio europeo (Reglamento MiCA).
+- **Coinbase (`coinbase.com`):** Una de las mayores plataformas internacionales de intercambio (*exchange*). Su presencia permite contrastar el modelo de intermediación frente a la autocustodia y contextualizar el acceso habitual de los principiantes al sector.
+- **Chainalysis (`chainalysis.com`):** Empresa especializada en análisis forense de blockchain y detección de fraudes. Aporta rigor técnico a nuestros retos antiestafa y refuerza la idea, estudiada en la Práctica 1, de que las transacciones en blockchain son seudónimas, públicas y trazables.
 
 ## Descripción del trabajo realizado
 
@@ -234,7 +249,14 @@ TryCoinLab/
 | Empecé tarde y tuve que hacer mi parte muy cerca de la entrega. | La dividí en pasos y subí cada página con su propio commit. |
 | No entendía cómo añadir mi parte al README sin cambiar la de mis compañeros. | Con ayuda de mis compañeros, partí de la última versión, hice pull y sustituí el archivo. |
 
-> Pendiente: el resto del equipo, cada uno con sus problemas reales.
+### Pablo Quiralte
+
+| Problema encontrado | Solución adoptada |
+|---|---|
+| **Rutas relativas desde la carpeta `public/`:** Al estar mis páginas dentro de una subcarpeta, era fácil equivocarse al enlazar hojas de estilo, scripts, imágenes o la página de inicio. | Utilizar `../` siempre que el recurso esté en la raíz o en otra carpeta (`../css/styles.css`, `../images/team/pablo.jpg`, `../index.html`) y rutas directas (`team.html`, `partners.html`) para páginas dentro de `public/`, comprobando cada enlace en el navegador. |
+| **Posibles conflictos al editar `README.md`:** Al ser un archivo compartido por los seis integrantes del grupo, editarlo a la vez podía generar conflictos en Git. | Hacer `Fetch origin` y `Pull origin` en GitHub Desktop justo antes de editar, modificar únicamente los apartados asignados al CEO y realizar `Commit` y `Push` inmediatamente después. |
+| **Coherencia visual sin modificar el CSS global:** Había que estructurar contenidos distintos (empresa, socios y currículum) manteniendo el mismo estilo que el resto de la web. | Reutilizar las clases definidas por el UX/UI Lead en `css/styles.css` (`rejilla`, `tarjeta`, `alerta`, `etiqueta`, `foto`, `boton`) y respetar intacta la plantilla de cabecera y pie de página. |
+| **Presentación de empresas reales en `partners.html`:** Era necesario incluir cuatro referentes reales del sector sin dar a entender que existe patrocinio ni usar marcas registradas. | Verificar manualmente la web oficial de cada empresa, abrir los enlaces en pestaña nueva con `target="_blank" rel="noopener"`, omitir sus logotipos y añadir un aviso visible con la clase `alerta` indicando que no existe acuerdo comercial. |
 
 ## Conclusiones
 
@@ -260,11 +282,13 @@ Lo del blog me ayudó a distinguir el contenido HTML de los estilos CSS. Podía 
 
 He hecho las páginas de planes e información legal y mi página personal. Como CFO, he visto que un proyecto necesita calcular costes e ingresos antes de poner precios, y que es normal tener pérdidas el primer año. También he practicado cómo subir cambios a un repositorio compartido con commit, push y pull. Si repitiera la práctica, empezaría antes para entender mejor cada paso.
 
-## Adrián Arribas
+### Adrián Arribas
 
 Empecé con poco nivel y he conseguido una web que funciona. Lo más útil ha sido entender cómo se conectan HTML, CSS y JavaScript y cómo trabajar en equipo con GitHub.
 
-> Pendiente: todo el equipo.
+### Pablo Quiralte
+
+El desarrollo de TryCoinLab nos ha permitido convertir un trabajo teórico sobre criptomonedas en una propuesta digital realista, estructurada y orientada a un problema real de seguridad para principiantes. A nivel técnico, trabajar con HTML, CSS, rutas relativas y un flujo colaborativo en Git y GitHub Pages nos ha acercado a cómo opera un equipo de desarrollo profesional, donde la organización, el respeto a la arquitectura común y el control de versiones son tan importantes como el código individual.
 
 ## Uso de IA
 
@@ -288,4 +312,6 @@ Utilicé ChatGPT para generar el código de la portada y sus estilos, el blog, e
 
 Me he apoyado en Claude para generar el código y los textos de mis páginas. Y de mi parte del README, buscó precios para los costes e hizo los cálculos. Yo aporté mis datos y mi foto, explicando el por qué de mi elección como CFO y mis intereses, y subí los cambios al repositorio.
 
-> Pendiente: el resto del equipo.
+### Pablo Quiralte
+
+He usado Gemini como apoyo durante todo mi trabajo. Me escribió gran parte del código de mis páginas (`startup.html`, `partners.html` y `team-pablo.html`) y me ayudó a redactar mis apartados del `README.md`. Yo aporté todos mis datos personales y del proyecto, comprobé las webs de las empresas del ecosistema, subí los cambios al repositorio desde GitHub Desktop, verifiqué cómo quedaban las páginas en el navegador y revisé todo el código antes de publicarlo.
