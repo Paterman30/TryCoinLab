@@ -282,7 +282,7 @@ He usado Claude como apoyo. Me ha ayudado a generar el código del laboratorio, 
 
 ### Esteban Puga
 
-Utilicé ChatGPT para generar el código de la portada y sus estilos, el blog, el logotipo y mi perfil, y para redactar mi parte del README. También me ayudó a consultar fuentes, probar las páginas y realizar las subidas desde GitHub Desktop. Yo aporté mis datos y la razón por la que elegí marketing, incorporé el contenido del blog y comprobé cómo se veía en el navegador.
+Utilicé ChatGPT para generar el código de la portada y sus estilos, el blog, el logotipo y mi perfil, y para redactar mi parte del README. También me ayudó a consultar fuentes, probar las páginas y realizar las subidas desde GitHub Desktop. Yo aporté mis datos y la razón por la que elegí marketing, incorporé el contenido del blog y comprobé cómo se veía en el navegador. Aporté una foto mía para el perfil y utilicé IA para poner el fondo blanco. La imagen se recortó y se comprimió en formato JPEG para la web.
 
 ### Jaime Aguilar
 
