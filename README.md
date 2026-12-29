@@ -34,20 +34,6 @@ Este archivo es el Documento de Diseño Detallado (DDD) del proyecto.
 
 Tienen prioridad alta las funciones sin las que el producto no resolvería el problema principal.
 
-### Pedro López, CPO
-
-Se me da bien organizar el equipo e identificar necesidades, y tengo experiencia entrenando a otros. Me encargué de las páginas de producto y preguntas frecuentes, y de definir las prioridades.
-
-### Problemas encontrados (Pedro)
-
-- **Git:** no distinguía commit y push. Lo resolví practicando con GitHub Desktop.
-- **Rutas:** me costó entender cuándo usar `../`. Lo resolví fijándome en la carpeta de cada archivo.
-- **Tiempo:** empecé tarde. Dividí el trabajo en partes y subí cada una al terminarla.
-
-### Conclusiones (Pedro)
-
-He aprendido a estructurar una página con HTML, a usar rutas relativas y a subir cambios con Git. Como CPO, he aprendido a separar lo que hace la demo de lo que solo es una propuesta.
-
 ## Modelo de negocio
 
 > Pendiente: Jaime Aguilar.
@@ -170,7 +156,7 @@ TryCoinLab/
 | No distinguía commit y push. | Practiqué con GitHub Desktop. |
 | Me costó entender cuándo usar `../`. | Me fijé en la carpeta de cada archivo. |
 | Empecé tarde. | Dividí el trabajo en partes y subí cada una al terminarla. |
-| Al editar el README, sustituí por error el título de otro apartado. | Lo detecté al revisar y lo restauré. |
+| Al editar el README, sustituí por error el título de otro apartado. | Lo vi al revisar la web con ayuda de Claude y lo restauré. |
 
 > Pendiente: el resto del equipo, cada uno con sus problemas reales.
 
