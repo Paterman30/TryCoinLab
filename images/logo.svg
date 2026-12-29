@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>TryCoinLab</title>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#070b2b"/>
+  <path d="M22 12H42 M26 12V27L13 47Q11 52 17 52H47Q53 52 51 47L38 27V12"
+        fill="none" stroke="#4fe3ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 37H40L46 47H18Z" fill="#4fe3ff"/>
+  <circle cx="32" cy="31" r="3" fill="#ffb454"/>
+</svg>
