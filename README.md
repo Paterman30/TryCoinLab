@@ -46,7 +46,21 @@ Tienen prioridad alta las funciones sin las que el producto no resolvería el pr
 
 ## Modelo de negocio
 
-> Pendiente: Jaime Aguilar.
+TryCoinLab seguiría un modelo **freemium**: una versión básica gratuita y dos planes de pago. No cobra comisiones porque no compra, vende ni guarda criptomonedas.
+
+| Plan | Precio | Incluye |
+|---|---|---|
+| Básico | 0 € | Simulador y 5 retos |
+| Pro | 4,99 €/mes | Todos los retos y seguimiento del progreso |
+| Aulas | 199 €/año | Hasta 30 alumnos y panel del profesor |
+
+Los planes son ficticios y la demo solo incluye el Básico.
+
+**Costes del primer año (1.117,92 €):** dominio 16,32 €, correo 81,60 €, alojamiento 120 €, publicidad 600 € y asesoría 300 €. Los tres últimos son hipótesis. No incluye sueldos, impuestos sobre beneficios ni constitución de la empresa.
+
+**Ingresos (escenario prudente, 778,35 €):** una media de 10 suscriptores Pro durante 12 meses y 2 centros Aulas, descontando el 21 % de IVA y la comisión de Stripe (1,5 % + 0,25 €). El primer año tendría pérdidas de 339,57 €.
+
+**Sostenibilidad:** con 2 centros, los ingresos cubrirían los costes con una media de 18 suscriptores Pro. La estrategia es priorizar Aulas, controlar la publicidad y no asumir sueldos hasta tener ingresos estables.
 
 ## Sitemap
 ```mermaid
@@ -74,6 +88,10 @@ graph LR
 La navegación tiene tres niveles: Inicio, las secciones y los perfiles. Ocho secciones están en el menú; las preguntas frecuentes y la información legal, en el pie. A los perfiles se entra desde el organigrama de Equipo. `404.html` no aparece porque solo se muestra cuando una dirección no existe.
 
 ## Asignación y criterios de roles
+
+### Jaime Aguilar · CFO
+
+Me interesa la parte económica y llevar un buen control de las cuentas. Me considero responsable, constante y organizado. Por eso me encargo de los costes, los ingresos y la sostenibilidad, y de las páginas de planes e información legal.
 
 > Pendiente: Pablo Quiralte, con un párrafo de cada integrante.
 
@@ -209,6 +227,13 @@ TryCoinLab/
 | Al abrir el blog directamente en Safari veía el texto y los enlaces sobre fondo blanco. | Comprobé la ruta de la hoja de estilos y abrí el proyecto con un servidor local desde la carpeta principal. Así pude ver las tarjetas y el diseño del equipo. |
 | Al buscar el proyecto en el Mac encontré varias carpetas con el mismo nombre. | Identifiqué la que contenía el repositorio de TryCoinLab y su archivo `index.html`. |
 
+### Jaime Aguilar
+
+| Problema | Solución |
+|---|---|
+| Empecé tarde y tuve que hacer mi parte muy cerca de la entrega. | La dividí en pasos y subí cada página con su propio commit. |
+| No entendía cómo añadir mi parte al README sin cambiar la de mis compañeros. | Con ayuda de mis compañeros, partí de la última versión, hice pull y sustituí el archivo. |
+
 > Pendiente: el resto del equipo, cada uno con sus problemas reales.
 
 ## Conclusiones
@@ -230,6 +255,10 @@ He aprendido a estructurar una página con HTML, a usar rutas relativas y a subi
 Al preparar la portada me pareció más útil proponer un envío de 0,25 monedas y comprobar el saldo que limitarme a decir que el simulador era fácil de usar. Para que el ejemplo tuviera sentido, había que comprobar con qué saldo empezaba el laboratorio de Adrián.
 
 Lo del blog me ayudó a distinguir el contenido HTML de los estilos CSS. Podía leer los tres artículos aunque faltara todo el diseño. Si repitiéramos la práctica, pediría a alguien que no conociera el proyecto que intentara completar un reto sin ayuda para ver en qué paso se pierde.
+
+### Jaime Aguilar
+
+He hecho las páginas de planes e información legal y mi página personal. Como CFO, he visto que un proyecto necesita calcular costes e ingresos antes de poner precios, y que es normal tener pérdidas el primer año. También he practicado cómo subir cambios a un repositorio compartido con commit, push y pull. Si repitiera la práctica, empezaría antes para entender mejor cada paso.
 
 ## Adrián Arribas
 
@@ -254,5 +283,9 @@ He usado Claude como apoyo. Me ha ayudado a generar el código del laboratorio, 
 ### Esteban Puga
 
 Utilicé ChatGPT para generar el código de la portada y sus estilos, el blog, el logotipo y mi perfil, y para redactar mi parte del README. También me ayudó a consultar fuentes, probar las páginas y realizar las subidas desde GitHub Desktop. Yo aporté mis datos y la razón por la que elegí marketing, incorporé el contenido del blog y comprobé cómo se veía en el navegador.
+
+### Jaime Aguilar
+
+Me he apoyado en Claude para generar el código y los textos de mis páginas. Y de mi parte del README, buscó precios para los costes e hizo los cálculos. Yo aporté mis datos y mi foto, explicando el por qué de mi elección como CFO y mis intereses, y subí los cambios al repositorio.
 
 > Pendiente: el resto del equipo.
