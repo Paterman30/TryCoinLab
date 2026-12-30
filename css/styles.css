@@ -25,6 +25,7 @@ img { max-width: 100%; height: auto; }
 .contenedor { max-width: 1140px; margin: 0 auto; padding: 0 1.25rem; }
 .seccion { padding: 3.5rem 0; }
 .centrado { text-align: center; }
+.contenedor > * + h2 { margin-top: 2.5rem; }
 
 /* 3. Cabecera y menú */
 .cabecera { border-bottom: 1px solid var(--borde); }
@@ -49,6 +50,7 @@ img { max-width: 100%; height: auto; }
 .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
 .tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 1.5rem; }
 .etiqueta { display: inline-block; border: 1px solid var(--cian); color: var(--cian); border-radius: 999px; padding: .1rem .7rem; font-size: .85rem; }
+.tarjeta .etiqueta { margin-bottom: .6rem; }
 .alerta { border-color: var(--aviso); }
 .alerta h3 { color: var(--aviso); }
 .precio { font: 700 2rem "Space Grotesk", sans-serif; color: var(--cian); }
@@ -72,7 +74,7 @@ th, td { border-bottom: 1px solid var(--borde); padding: .75rem; text-align: lef
 /* 10. Organigrama y perfiles */
 .organigrama { text-align: center; }
 .organigrama .rejilla { margin-top: 1.5rem; }
-.foto { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; border: 3px solid var(--cian); }
+.foto { width: 180px; height: 180px; object-fit: cover; object-position: center 20%; border-radius: 50%; border: 3px solid var(--cian); }
 
 /* 11. Pie */
 .pie { border-top: 1px solid var(--borde); padding: 2rem 0; font-size: .9rem; text-align: center; }

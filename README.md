@@ -155,7 +155,7 @@ El formulario de contacto (`contact.html` y `contact.js`) comprueba nombre, emai
 
 En Inicio se reutilizan el menú, el pie, las tarjetas y los botones del equipo. Los estilos de la cadena de bloques están en `css/inicio.css` para que solo afecten a la portada. Las etiquetas `details` y `summary` permiten pensar la respuesta antes de desplegar la explicación sin añadir más JavaScript.
 
-Cada artículo incluye fecha, fuente y un enlace al perfil de su autor. El logotipo original de TryCoinLab está en `images/logo.svg`. El matraz representa el laboratorio y la moneda naranja recuerda el bloque alterado de Inicio. Al ser un dibujo vectorial, se puede usar tanto en la pestaña del navegador como en el perfil sin perder nitidez.
+Cada artículo incluye fecha, fuente y un enlace al perfil de su autor. El logotipo original de TryCoinLab está en `images/logo.svg`. El matraz representa el laboratorio y la moneda naranja recuerda el bloque alterado de Inicio. Al ser un dibujo vectorial, se ve nítido a cualquier tamaño, también en la pestaña del navegador.
 
 ## Selección de socios
 
@@ -203,9 +203,9 @@ TryCoinLab/
 ├── .gitignore      Archivos que Git no sube
 ├── public/         Páginas secundarias y perfiles
 ├── css/            Estilos comunes y de algunas páginas
-├── js/             Menú y laboratorio
+├── js/             Menú, laboratorio y formulario de contacto
 ├── images/         Imágenes; las fotos, en images/team/
-└── docs/           Documentos descargables
+└── docs/           Reservada para documentos (ahora vacía)
 ```
 
 ## Problemas encontrados y soluciones
